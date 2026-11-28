@@ -1,11 +1,21 @@
 # Save as .github/workflows/deploy.yml
-# Requires: repo Settings > Pages > Source = "GitHub Actions"
-#           repo Settings > Secrets and variables > Actions > Variables > YT_API_KEY
-name: Deploy The Main Site
+#
+# Setup (once):
+#   1. Repo > Settings > Pages > Source: "GitHub Actions".
+#   2. Repo > Settings > Secrets and variables > Actions > New repository secret:
+#      YT_API_KEY = a YouTube Data API v3 key (optional; without it episodes are built without videos).
+#      The key is only used on the build server and is never written into the page.
+#   3. Put the page in the repo root as index.html, next to build-episodes.js.
+#
+# The site is rebuilt on every push to main, every Monday (new episodes), and on demand.
+
+name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 12 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -18,29 +28,35 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build site with the YouTube API key
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build episodes.json and embed it in index.html
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-        run: |
-          test -n "$YT_API_KEY" || { echo "::error::Repository variable YT_API_KEY is not set"; exit 1; }
-          mkdir -p _site
-          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' ./ _site/
-          sed -i "s|__YT_API_KEY__|${YT_API_KEY}|g" _site/index.html
-          grep -q "__YT_API_KEY__" _site/index.html && { echo "::error::Placeholder was not replaced"; exit 1; } || true
+        run: node build-episodes.js --inject index.html
 
-      - uses: actions/configure-pages@v5
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp index.html episodes.json _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4

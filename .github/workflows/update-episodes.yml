@@ -1,0 +1,66 @@
+# Save as .github/workflows/update-episodes.yml
+# (GitHub only runs workflows from that folder, not from the repo root.)
+#
+# What it does: checks the podcast feed (and YouTube) for new episodes, and if anything changed,
+# commits the refreshed episodes.json + index.html to main and then runs the "Deploy to GitHub Pages"
+# workflow (deploy.yml) so the site updates.
+#
+# Setup (once):
+#   - Settings > Actions > General > Workflow permissions: "Read and write permissions".
+#   - Optional secret YT_API_KEY (YouTube Data API v3 key) so new episodes get their videos.
+#   - Optional repository variable FEED_URL if the feed can't be found through Apple Podcasts.
+#
+# Run it by hand any time from the Actions tab > Update episodes > Run workflow.
+
+name: Update episodes
+
+on:
+  schedule:
+    - cron: "0 14 * * 1,5"   # Mondays and Fridays, 14:00 UTC = 10:00 Puerto Rico (AST, no daylight saving)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-episodes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild episode data
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          FEED_URL: ${{ vars.FEED_URL }}
+        run: node build-episodes.js --inject index.html
+
+      - name: Commit changes
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain -- episodes.json index.html)" ]; then
+            echo "No new episodes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes.json index.html
+          git commit -m "Update episodes"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN don't start other workflows, so start the deploy explicitly.
+      - name: Deploy the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml

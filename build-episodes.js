@@ -26,7 +26,7 @@ const FEED_URL = process.env.FEED_URL || '';
 const YT_API_KEY = process.env.YT_API_KEY || '';
 const CHANNELS = [{ key: 'dulce', handle: '@DulcePodcast' }];   // YouTube channels searched for episode videos
 const NO_VIDEO_MAX = 51;                            // episodes 1-51 are audio only
-const SUMMARY_MAX = 400;                            // characters kept from each description
+const SUMMARY_MAX = 400;                            // max characters kept from the first line of each description
 const OUT = 'episodes.json';
 
 const args = process.argv.slice(2);
@@ -53,8 +53,9 @@ const attr = (xml, name, a) => {
   const m = xml.match(new RegExp('<' + name + '\\s[^>]*?' + a + '="([^"]*)"', 'i'));
   return m ? decode(m[1]) : '';
 };
-const stripHtml = (s) => decode(s.replace(/<\/(p|div|li)>|<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' '))
-  .replace(/\s+/g, ' ').trim();
+const stripHtml = (s) => decode(s.replace(/<\/(p|div|li)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
+  .split(/\r?\n/).map((l) => l.replace(/[ \t\u00a0]+/g, ' ').trim()).filter(Boolean).join('\n');
+const firstLine = (s) => stripHtml(s).split('\n')[0] || '';
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -73,7 +74,7 @@ function parseFeed(xml) {
   const items = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
   const eps = items.map((it) => ({
     rawTitle: tag(it, 'title'),
-    summary: stripHtml(tag(it, 'description') || tag(it, 'itunes:summary')),
+    summary: firstLine(tag(it, 'description') || tag(it, 'itunes:summary')),
     date: new Date(tag(it, 'pubDate')),
     image: attr(it, 'itunes:image', 'href') || channelImage || '',
     link: tag(it, 'link'),
@@ -150,6 +151,11 @@ function matchVideos(episodes, key, videos) {
     console.warn('YT_API_KEY not set: building without matched videos.');
   }
 
+  try {                                              // nothing changed? keep the old timestamp so git sees no diff
+    const prev = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+    const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+    if (same(prev.episodes, episodes) && same(prev.meta.channels, meta.channels)) meta.generated = prev.meta.generated;
+  } catch (e) { /* first run */ }
   const data = { meta, episodes };
   fs.writeFileSync(OUT, JSON.stringify(data, null, 1));
   console.log('Wrote ' + OUT);

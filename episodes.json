@@ -1,14 +1,20 @@
 {
  "meta": {
-  "generated": "2026-11-28T20:37:51.036Z",
-  "channels": {
-   "dulce": {
-    "url": "https://www.youtube.com/@DulcePodcast/videos",
-    "uploads": "UU10hhsvyxH6eeXLh4yMEm8w"
-   }
-  }
+  "generated": "2026-11-30T15:00:26.211Z",
+  "channels": {}
  },
  "episodes": [
+  {
+   "num": 387,
+   "title": "387: Mi \"break\" del Open Mic y Black Friday",
+   "bareTitle": "Mi \"break\" del Open Mic y Black Friday",
+   "summary": "Angel habla sobre la razón de su ausencia en el open mic y lo irrelevante que es Black Friday en la actualidad.",
+   "date": "2026-11-30T10:00:00.000Z",
+   "image": "https://audioboom.com/i/43965107/s=1400x1400/el=1/rt=fill.png",
+   "link": "https://audioboom.com/posts/8982662",
+   "video": null,
+   "channel": null
+  },
   {
    "num": 386,
    "title": "386: Julio y Kiwi corrieron el Open Mic",
@@ -17,11 +23,8 @@
    "date": "2026-11-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/43955240/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8980076",
-   "video": {
-    "id": "ko2KX-dh4d8",
-    "title": "Julio y Kiwi corrieron el Open Mic"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 385,
@@ -31,11 +34,8 @@
    "date": "2026-11-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/43940356/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8977230",
-   "video": {
-    "id": "WJq-EGf-aXw",
-    "title": "Open Mic | Noviembre 2, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 384,
@@ -45,11 +45,8 @@
    "date": "2026-11-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/43940326/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8977225",
-   "video": {
-    "id": "Q-SAexODSI0",
-    "title": "Open Mic | Octubre 26 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 383,
@@ -59,11 +56,8 @@
    "date": "2026-11-02T10:00:00.000Z",
    "image": "https://audioboom.com/i/43920144/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8972006",
-   "video": {
-    "id": "9kKGs2xLUMU",
-    "title": "Open Mic | Octubre 19 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 382,
@@ -73,11 +67,8 @@
    "date": "2026-10-26T10:00:00.000Z",
    "image": "https://audioboom.com/i/43901017/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8968633",
-   "video": {
-    "id": "0_Hb_LxBkxE",
-    "title": "Open Mic | Octubre 12 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 381,
@@ -87,11 +78,8 @@
    "date": "2026-10-19T10:00:00.000Z",
    "image": "https://audioboom.com/i/43891689/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8966291",
-   "video": {
-    "id": "CS7qbjcUmAU",
-    "title": "Open Mic | Octubre 5, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 380,
@@ -101,11 +89,8 @@
    "date": "2026-10-12T10:00:00.000Z",
    "image": "https://audioboom.com/i/43878793/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8963114",
-   "video": {
-    "id": "BAlQSh0POIc",
-    "title": "Open Mic | Septiembre 28, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 379,
@@ -115,11 +100,8 @@
    "date": "2026-10-08T22:00:00.000Z",
    "image": "https://audioboom.com/i/43875561/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8962355",
-   "video": {
-    "id": "1n4jt8n7Cjg",
-    "title": "Primetime en 7eight7 feat. Kriss du Cecille"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 378,
@@ -129,11 +111,8 @@
    "date": "2026-10-05T10:00:00.000Z",
    "image": "https://audioboom.com/i/43867287/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8960280",
-   "video": {
-    "id": "k4ehH6Qnklk",
-    "title": "Open Mic | Septiembre 21, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 377,
@@ -143,11 +122,8 @@
    "date": "2026-10-01T10:00:00.000Z",
    "image": "https://audioboom.com/i/43862612/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8959067",
-   "video": {
-    "id": "oZJG6twoBqQ",
-    "title": "La Comedia en Puerto Rico Está Cambiando"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 376,
@@ -157,11 +133,8 @@
    "date": "2026-09-28T10:00:00.000Z",
    "image": "https://audioboom.com/i/43857592/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8957718",
-   "video": {
-    "id": "3NLHMFjzLLI",
-    "title": "Open Mic | Septiembre 14, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 375,
@@ -171,11 +144,8 @@
    "date": "2026-09-21T10:00:00.000Z",
    "image": "https://audioboom.com/i/43845002/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8954560",
-   "video": {
-    "id": "Ryf1XuUcIRM",
-    "title": "Open Mic | Septiembre 7, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 374,
@@ -185,11 +155,8 @@
    "date": "2026-09-14T10:00:00.000Z",
    "image": "https://audioboom.com/i/43825956/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8949721",
-   "video": {
-    "id": "lmpmVuw2pNI",
-    "title": "Open Mic | Agosto 31, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 373,
@@ -199,11 +166,8 @@
    "date": "2026-09-07T10:00:00.000Z",
    "image": "https://audioboom.com/i/43809938/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8945577",
-   "video": {
-    "id": "RtMpcTz1oA8",
-    "title": "Open Mic | Agosto 24, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 372,
@@ -213,11 +177,8 @@
    "date": "2026-08-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/43798716/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8942793",
-   "video": {
-    "id": "ZP-ze8f_SmA",
-    "title": "Open Mic | Agosto 17, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 371,
@@ -227,11 +188,8 @@
    "date": "2026-08-24T10:00:00.000Z",
    "image": "https://audioboom.com/i/43805364/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8944410",
-   "video": {
-    "id": "WvGNKjP9GnU",
-    "title": "Open Mic | Agosto 10, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 370,
@@ -241,11 +199,8 @@
    "date": "2026-08-17T10:00:00.000Z",
    "image": "https://audioboom.com/i/43781194/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8937822",
-   "video": {
-    "id": "87JHPXeHSiw",
-    "title": "Open Mic | Agosto 3, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 369,
@@ -255,11 +210,8 @@
    "date": "2026-08-10T10:00:00.000Z",
    "image": "https://audioboom.com/i/43781192/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8937821",
-   "video": {
-    "id": "sjd6FvooTYY",
-    "title": "Open Mic | Julio 27, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 368,
@@ -269,11 +221,8 @@
    "date": "2026-08-04T03:07:00.000Z",
    "image": "https://audioboom.com/i/43766474/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8934102",
-   "video": {
-    "id": "9ApdiUoeBFc",
-    "title": "Open Mic | Julio 20, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 367,
@@ -283,11 +232,8 @@
    "date": "2026-07-27T10:00:00.000Z",
    "image": "https://audioboom.com/i/43766470/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8934101",
-   "video": {
-    "id": "cqwIEddajWE",
-    "title": "Open Mic | Julio 13, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 366,
@@ -297,11 +243,8 @@
    "date": "2026-07-20T10:00:00.000Z",
    "image": "https://audioboom.com/i/43750841/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8930066",
-   "video": {
-    "id": "Inm9hJTne1M",
-    "title": "Open Mic | Julio 6, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 365,
@@ -311,11 +254,8 @@
    "date": "2026-07-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/43738049/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8926777",
-   "video": {
-    "id": "jxpEUnbbccA",
-    "title": "Open Mic | Junio 29, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 364,
@@ -325,11 +265,8 @@
    "date": "2026-07-06T10:00:00.000Z",
    "image": "https://audioboom.com/i/43733691/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8921728",
-   "video": {
-    "id": "TUqbuWDe3Wg",
-    "title": "Open Mic | Junio 22, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 363,
@@ -339,11 +276,8 @@
    "date": "2026-06-29T10:00:00.000Z",
    "image": "https://audioboom.com/i/43718336/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8921727",
-   "video": {
-    "id": "k36Y5HbgZv0",
-    "title": "Open Mic | Junio 15, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 362,
@@ -353,11 +287,8 @@
    "date": "2026-06-22T10:00:00.000Z",
    "image": "https://audioboom.com/i/43708328/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8919260",
-   "video": {
-    "id": "56MSIRabv5Q",
-    "title": "Open Mic | Junio 8, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 361,
@@ -367,11 +298,8 @@
    "date": "2026-06-15T10:00:00.000Z",
    "image": "https://audioboom.com/i/43684611/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8913312",
-   "video": {
-    "id": "QsLjuSbHYxk",
-    "title": "Open Mic | Junio 1, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 360,
@@ -381,11 +309,8 @@
    "date": "2026-06-08T10:00:00.000Z",
    "image": "https://audioboom.com/i/43684049/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8913162",
-   "video": {
-    "id": "ccRncZYNeDE",
-    "title": "Open Mic | Mayo 25, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 359,
@@ -395,11 +320,8 @@
    "date": "2026-06-01T15:12:17.000Z",
    "image": "https://audioboom.com/i/43672840/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8910262",
-   "video": {
-    "id": "d4R2znflRfY",
-    "title": "Open Mic | Mayo 18, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 358,
@@ -409,11 +331,8 @@
    "date": "2026-05-25T10:00:00.000Z",
    "image": "https://audioboom.com/i/43661742/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8907492",
-   "video": {
-    "id": "YQtPf8BmzS0",
-    "title": "Open Mic | Mayo 11, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 357,
@@ -423,11 +342,8 @@
    "date": "2026-05-18T10:00:00.000Z",
    "image": "https://audioboom.com/i/43650737/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8904615",
-   "video": {
-    "id": "13P7Q--XD2o",
-    "title": "Open Mic | Mayo 4, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 356,
@@ -437,11 +353,8 @@
    "date": "2026-05-11T10:00:00.000Z",
    "image": "https://audioboom.com/i/43639120/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8901697",
-   "video": {
-    "id": "OcFu5eJ6aFA",
-    "title": "Open Mic | Abril 27, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 355,
@@ -451,11 +364,8 @@
    "date": "2026-05-04T10:00:00.000Z",
    "image": "https://audioboom.com/i/43616565/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8895805",
-   "video": {
-    "id": "YpWGJ2Ogl2k",
-    "title": "Talent Show | Abril 20, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 354,
@@ -465,11 +375,8 @@
    "date": "2026-04-27T10:00:00.000Z",
    "image": "https://audioboom.com/i/43615927/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8895649",
-   "video": {
-    "id": "uL0YaHw27dE",
-    "title": "Open Mic | Abril 13, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 353,
@@ -479,11 +386,8 @@
    "date": "2026-04-20T10:00:00.000Z",
    "image": "https://audioboom.com/i/43600736/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8891815",
-   "video": {
-    "id": "Dl4H5NcI8O4",
-    "title": "Open Mic | Abril 6, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 352,
@@ -493,11 +397,8 @@
    "date": "2026-04-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/43565880/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8883161",
-   "video": {
-    "id": "6VwHMsvlUmI",
-    "title": "Open Mic | Marzo 30, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 351,
@@ -507,11 +408,8 @@
    "date": "2026-04-06T10:00:00.000Z",
    "image": "https://audioboom.com/i/43549620/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8878834",
-   "video": {
-    "id": "21lSql5Uulg",
-    "title": "Open Mic | Marzo 23, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 350,
@@ -521,11 +419,8 @@
    "date": "2026-03-30T10:00:00.000Z",
    "image": "https://audioboom.com/i/43548276/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8878485",
-   "video": {
-    "id": "9SKYc0U-gEg",
-    "title": "Open Mic | Marzo 16, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 349,
@@ -535,11 +430,8 @@
    "date": "2026-03-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/43543661/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8877377",
-   "video": {
-    "id": "vZcV3TnpeLE",
-    "title": "Open Mic | Marzo 9, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 348,
@@ -549,11 +441,8 @@
    "date": "2026-03-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/43532241/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8874355",
-   "video": {
-    "id": "5yK491ETskY",
-    "title": "Open Mic | Marzo 2, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 347,
@@ -563,11 +452,8 @@
    "date": "2026-03-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/43513382/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8865687",
-   "video": {
-    "id": "wFBPQWw8xu0",
-    "title": "Open Mic | Febrero 23, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 346,
@@ -577,11 +463,8 @@
    "date": "2026-03-02T10:00:00.000Z",
    "image": "https://audioboom.com/i/43485949/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8863889",
-   "video": {
-    "id": "evj_brtw7w0",
-    "title": "Open Mic | Febrero 16, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 345,
@@ -591,11 +474,8 @@
    "date": "2026-02-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/43482972/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8863319",
-   "video": {
-    "id": "ypazKw2mNsc",
-    "title": "Open Mic | Febrero 9, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 344,
@@ -605,11 +485,8 @@
    "date": "2026-02-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/43473544/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8861679",
-   "video": {
-    "id": "eNA5jxF2xO4",
-    "title": "Open Mic | Febrero 2, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 343,
@@ -619,11 +496,8 @@
    "date": "2026-02-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/43458560/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8858768",
-   "video": {
-    "id": "Xor8hvt1DbE",
-    "title": "Open Mic | Enero 26, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 342,
@@ -633,11 +507,8 @@
    "date": "2026-02-02T10:00:00.000Z",
    "image": "https://audioboom.com/i/43442397/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8855589",
-   "video": {
-    "id": "_jChCOCYyIQ",
-    "title": "Open Mic | Enero 19, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 341,
@@ -647,11 +518,8 @@
    "date": "2026-01-26T10:00:00.000Z",
    "image": "https://audioboom.com/i/43395547/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8844998",
-   "video": {
-    "id": "YL6ErwAZV98",
-    "title": "Open Mic | Enero 12, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 340,
@@ -661,11 +529,8 @@
    "date": "2026-01-19T10:00:00.000Z",
    "image": "https://audioboom.com/i/43395544/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8844997",
-   "video": {
-    "id": "C6kewFpyACk",
-    "title": "Open Mic | Enero 5, 2026"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 339,
@@ -675,11 +540,8 @@
    "date": "2026-01-12T10:00:00.000Z",
    "image": "https://audioboom.com/i/43311047/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8827961",
-   "video": {
-    "id": "nbAuIvLHyx0",
-    "title": "Open Mic | Diciembre 29, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 338,
@@ -689,11 +551,8 @@
    "date": "2026-01-05T10:00:00.000Z",
    "image": "https://audioboom.com/i/43301637/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8826058",
-   "video": {
-    "id": "WLJsuutMBfE",
-    "title": "Open Mic | Diciembre 22, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 337,
@@ -703,11 +562,8 @@
    "date": "2025-12-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/43295515/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8824841",
-   "video": {
-    "id": "4O5Au66ecig",
-    "title": "Open Mic en La Mordida | Diciembre 14, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 336,
@@ -717,11 +573,8 @@
    "date": "2025-12-29T10:00:00.000Z",
    "image": "https://audioboom.com/i/43292499/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8824223",
-   "video": {
-    "id": "ImATC2Ynmwo",
-    "title": "Open Mic | Diciembre 15, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 335,
@@ -731,11 +584,8 @@
    "date": "2025-12-22T10:00:00.000Z",
    "image": "https://audioboom.com/i/43283433/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8822402",
-   "video": {
-    "id": "SfZSx2rn11E",
-    "title": "Open Mic | Diciembre 8, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 334,
@@ -745,11 +595,8 @@
    "date": "2025-12-15T10:00:00.000Z",
    "image": "https://audioboom.com/i/43245035/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8815039",
-   "video": {
-    "id": "fc1ArKlVfXQ",
-    "title": "Open Mic | Diciembre 1, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 333,
@@ -759,11 +606,8 @@
    "date": "2025-12-08T10:00:00.000Z",
    "image": "https://audioboom.com/i/43233119/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8813897",
-   "video": {
-    "id": "-zZ2xmVdjDA",
-    "title": "Open Mic | Noviembre 24, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 332,
@@ -773,11 +617,8 @@
    "date": "2025-12-01T10:00:00.000Z",
    "image": "https://audioboom.com/i/43228537/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8812986",
-   "video": {
-    "id": "mN42Kdi-YCY",
-    "title": "Open Mic | Noviembre 17, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 331,
@@ -787,11 +628,8 @@
    "date": "2025-11-24T10:00:00.000Z",
    "image": "https://audioboom.com/i/43213187/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8809960",
-   "video": {
-    "id": "aKIsnTac4f8",
-    "title": "Open Mic | Noviembre 10, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 330,
@@ -801,11 +639,8 @@
    "date": "2025-11-17T10:00:00.000Z",
    "image": "https://audioboom.com/i/43198657/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8807054",
-   "video": {
-    "id": "yRTD9ao3YYY",
-    "title": "Open Mic | Noviembre 3, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 329,
@@ -815,11 +650,8 @@
    "date": "2025-11-10T10:00:00.000Z",
    "image": "https://audioboom.com/i/43183430/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8804020",
-   "video": {
-    "id": "XUKv5xB99c0",
-    "title": "Open Mic | Octubre 27, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 328,
@@ -829,11 +661,8 @@
    "date": "2025-11-07T10:00:00.000Z",
    "image": "https://audioboom.com/i/43179758/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8803317",
-   "video": {
-    "id": "L18KtbudMuc",
-    "title": "El Caco & El Rockero"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 327,
@@ -843,11 +672,8 @@
    "date": "2025-11-03T14:33:24.000Z",
    "image": "https://audioboom.com/i/43158822/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8799173",
-   "video": {
-    "id": "BamP2H9mx_E",
-    "title": "Open Mic | Octubre 20, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 326,
@@ -857,11 +683,8 @@
    "date": "2025-10-27T10:00:00.000Z",
    "image": "https://audioboom.com/i/43142972/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8796117",
-   "video": {
-    "id": "9Ytg0L0YYxU",
-    "title": "Open Mic | Octubre 13, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 325,
@@ -871,11 +694,8 @@
    "date": "2025-10-20T10:00:00.000Z",
    "image": "https://audioboom.com/i/43130358/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8793561",
-   "video": {
-    "id": "t_yBwkN4WFI",
-    "title": "Open Mic | Octubre 6, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 324,
@@ -885,11 +705,8 @@
    "date": "2025-10-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/43114214/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8790231",
-   "video": {
-    "id": "82f9dCJFX_8",
-    "title": "Open Mic | Septiembre 29, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 323,
@@ -899,11 +716,8 @@
    "date": "2025-10-06T10:00:00.000Z",
    "image": "https://audioboom.com/i/43098418/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8787022",
-   "video": {
-    "id": "VgUivPYqrdY",
-    "title": "Open Mic | Septiembre 22, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 322,
@@ -913,11 +727,8 @@
    "date": "2025-09-29T10:00:00.000Z",
    "image": "https://audioboom.com/i/43082769/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8783962",
-   "video": {
-    "id": "HTK9Uqeqz-0",
-    "title": "Open Mic | Septiembre 15, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 321,
@@ -927,11 +738,8 @@
    "date": "2025-09-22T10:00:00.000Z",
    "image": "https://audioboom.com/i/43065368/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8780521",
-   "video": {
-    "id": "7agOqYD44MY",
-    "title": "Open Mic | Septiembre 8, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 320,
@@ -941,11 +749,8 @@
    "date": "2025-09-15T10:00:00.000Z",
    "image": "https://audioboom.com/i/43046619/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8776842",
-   "video": {
-    "id": "vDxwojGRF7M",
-    "title": "Open Mic | Septiembre 1, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 319,
@@ -955,11 +760,8 @@
    "date": "2025-09-08T10:00:00.000Z",
    "image": "https://audioboom.com/i/43024038/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8772294",
-   "video": {
-    "id": "h3G1C9fSrWo",
-    "title": "Open Mic | Agosto 25, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 318,
@@ -969,11 +771,8 @@
    "date": "2025-09-01T10:00:00.000Z",
    "image": "https://audioboom.com/i/43014233/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8770495",
-   "video": {
-    "id": "ce9DT59frzk",
-    "title": "Open Mic | Agosto 18, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 317,
@@ -983,11 +782,8 @@
    "date": "2025-08-25T10:00:00.000Z",
    "image": "https://audioboom.com/i/42997507/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8767157",
-   "video": {
-    "id": "VxCWJ4h4ICY",
-    "title": "Open Mic | Agosto 11, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 316,
@@ -997,11 +793,8 @@
    "date": "2025-08-18T10:00:00.000Z",
    "image": "https://audioboom.com/i/42983574/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8764278",
-   "video": {
-    "id": "YvO1YKe62FM",
-    "title": "Open Mic | Agosto 4, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 315,
@@ -1011,11 +804,8 @@
    "date": "2025-08-11T10:00:00.000Z",
    "image": "https://audioboom.com/i/42970014/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8761514",
-   "video": {
-    "id": "thXbYUcvke8",
-    "title": "Open Mic | Julio 28, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 314,
@@ -1025,11 +815,8 @@
    "date": "2025-08-04T10:00:00.000Z",
    "image": "https://audioboom.com/i/42941182/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8755634",
-   "video": {
-    "id": "vr_0HgzLVTk",
-    "title": "Open Mic | Julio 21, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 313,
@@ -1039,11 +826,8 @@
    "date": "2025-07-28T10:00:00.000Z",
    "image": "https://audioboom.com/i/42939051/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8755216",
-   "video": {
-    "id": "Q0doIeo-DKk",
-    "title": "Open Mic | Julio 14, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 312,
@@ -1053,11 +837,8 @@
    "date": "2025-07-21T10:00:00.000Z",
    "image": "https://audioboom.com/i/42913075/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8749821",
-   "video": {
-    "id": "LUYeeHM0Qf4",
-    "title": "Open Mic | Julio 7, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 311,
@@ -1067,11 +848,8 @@
    "date": "2025-07-14T10:00:00.000Z",
    "image": "https://audioboom.com/i/42905176/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8748084",
-   "video": {
-    "id": "oy5axio8qWY",
-    "title": "Open Mic | Junio 30, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 310,
@@ -1081,11 +859,8 @@
    "date": "2025-07-07T16:34:48.000Z",
    "image": "https://audioboom.com/i/42890869/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8745280",
-   "video": {
-    "id": "LPwFVdstFqI",
-    "title": "Open Mic | Junio 23, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 309,
@@ -1095,11 +870,8 @@
    "date": "2025-06-30T10:00:00.000Z",
    "image": "https://audioboom.com/i/42874508/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8742179",
-   "video": {
-    "id": "E8Xw4Tl00Lo",
-    "title": "Open Mic | Junio 16, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 308,
@@ -1109,11 +881,8 @@
    "date": "2025-06-23T15:28:36.000Z",
    "image": "https://audioboom.com/i/42859320/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8739032",
-   "video": {
-    "id": "_ml42pTg_O0",
-    "title": "Open Mic | Junio 9, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 307,
@@ -1123,11 +892,8 @@
    "date": "2025-06-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/42842461/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8735639",
-   "video": {
-    "id": "j8MXRFN-6O4",
-    "title": "Open Mic | Junio 2, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 306,
@@ -1137,11 +903,8 @@
    "date": "2025-06-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/42826314/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8732290",
-   "video": {
-    "id": "A_rfPDCZtsY",
-    "title": "Open Mic | Mayo 26, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 305,
@@ -1151,11 +914,8 @@
    "date": "2025-06-08T23:39:59.000Z",
    "image": "https://audioboom.com/i/42826311/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8732289",
-   "video": {
-    "id": "JJ5BVEDNK00",
-    "title": "Open Mic | Mayo 19, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 304,
@@ -1165,11 +925,8 @@
    "date": "2025-05-26T10:00:00.000Z",
    "image": "https://audioboom.com/i/42793338/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8725510",
-   "video": {
-    "id": "6AL9T8JOtsY",
-    "title": "Open Mic | Mayo 12, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 303,
@@ -1179,11 +936,8 @@
    "date": "2025-05-19T21:34:21.000Z",
    "image": "https://audioboom.com/i/42779162/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8722563",
-   "video": {
-    "id": "CtzVtZFxEEQ",
-    "title": "Open Mic | Mayo 5, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 302,
@@ -1193,11 +947,8 @@
    "date": "2025-05-12T20:59:00.000Z",
    "image": "https://audioboom.com/i/42762537/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8719174",
-   "video": {
-    "id": "jc7jvhgrWCI",
-    "title": "Open Mic | Abril 28, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 301,
@@ -1207,11 +958,8 @@
    "date": "2025-05-05T10:00:00.000Z",
    "image": "https://audioboom.com/i/42762532/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8719173",
-   "video": {
-    "id": "FIezfXhp1bI",
-    "title": "Open Mic | Abril 21, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 300,
@@ -1221,11 +969,8 @@
    "date": "2025-04-28T15:40:09.000Z",
    "image": "https://audioboom.com/i/42728311/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8712174",
-   "video": {
-    "id": "yJ6IY0PmYhw",
-    "title": "Open Mic | Abril 14, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 299,
@@ -1235,11 +980,8 @@
    "date": "2025-04-21T10:00:00.000Z",
    "image": "https://audioboom.com/i/42691180/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8704421",
-   "video": {
-    "id": "cV4O2ue-dz0",
-    "title": "Open Mic | Abril 7, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 298,
@@ -1249,11 +991,8 @@
    "date": "2025-04-14T10:00:00.000Z",
    "image": "https://audioboom.com/i/42691168/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8704419",
-   "video": {
-    "id": "oVyiUycgBcg",
-    "title": "Open Mic | Marzo 31, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 297,
@@ -1263,11 +1002,8 @@
    "date": "2025-04-07T10:00:00.000Z",
    "image": "https://audioboom.com/i/42672828/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8700766",
-   "video": {
-    "id": "GPHsUSD89hQ",
-    "title": "Open Mic | Marzo 24, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 296,
@@ -1277,11 +1013,8 @@
    "date": "2025-03-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/42652303/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8696703",
-   "video": {
-    "id": "IKfyk0YW6dI",
-    "title": "Open Mic | Marzo 17, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 295,
@@ -1291,11 +1024,8 @@
    "date": "2025-03-24T10:00:00.000Z",
    "image": "https://audioboom.com/i/42636784/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8693517",
-   "video": {
-    "id": "fdQaHbNbwmg",
-    "title": "Open Mic | Marzo 10, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 294,
@@ -1305,11 +1035,8 @@
    "date": "2025-03-17T17:00:47.000Z",
    "image": "https://audioboom.com/i/42560157/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8673358",
-   "video": {
-    "id": "omjQTCeiO3c",
-    "title": "Open Mic | Marzo 3, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 293,
@@ -1319,11 +1046,8 @@
    "date": "2025-03-10T10:00:00.000Z",
    "image": "https://audioboom.com/i/42526788/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8666125",
-   "video": {
-    "id": "4jWaNciv998",
-    "title": "Open Mic | Febrero 24, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 292,
@@ -1333,11 +1057,8 @@
    "date": "2025-03-03T19:56:13.000Z",
    "image": "https://audioboom.com/i/42511930/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8663329",
-   "video": {
-    "id": "f0gje2s6hzM",
-    "title": "Open Mic | Febrero 17, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 291,
@@ -1347,11 +1068,8 @@
    "date": "2025-02-24T10:00:00.000Z",
    "image": "https://audioboom.com/i/42486376/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8658331",
-   "video": {
-    "id": "6roqe9MgINU",
-    "title": "Open Mic | Febrero 10, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 290,
@@ -1361,11 +1079,8 @@
    "date": "2025-02-17T10:00:00.000Z",
    "image": "https://audioboom.com/i/42454262/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8651911",
-   "video": {
-    "id": "4HqokDbA4js",
-    "title": "Open Mic | Febrero 3, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 289,
@@ -1375,11 +1090,8 @@
    "date": "2025-02-10T10:00:00.000Z",
    "image": "https://audioboom.com/i/42449628/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8650979",
-   "video": {
-    "id": "cKMm_TX2rKU",
-    "title": "Open Mic | Enero 27, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 288,
@@ -1389,11 +1101,8 @@
    "date": "2025-02-03T10:00:00.000Z",
    "image": "https://audioboom.com/i/42409176/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8642634",
-   "video": {
-    "id": "5vijvVNWL3k",
-    "title": "Open Mic | Enero 20, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 287,
@@ -1403,11 +1112,8 @@
    "date": "2025-01-27T10:00:00.000Z",
    "image": "https://audioboom.com/i/42406736/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8642133",
-   "video": {
-    "id": "M19qKF4RdZs",
-    "title": "Open Mic | Enero 13, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 286,
@@ -1417,11 +1123,8 @@
    "date": "2025-01-20T10:00:00.000Z",
    "image": "https://audioboom.com/i/42393692/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8639536",
-   "video": {
-    "id": "34Ba2NgtMsg",
-    "title": "Open Mic | Enero 6, 2025"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 285,
@@ -1431,11 +1134,8 @@
    "date": "2025-01-14T23:16:45.000Z",
    "image": "https://audioboom.com/i/42386099/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8637622",
-   "video": {
-    "id": "yXPiEED5P5M",
-    "title": "Open Mic | Diciembre 30, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 284,
@@ -1445,11 +1145,8 @@
    "date": "2025-01-06T20:19:43.000Z",
    "image": "https://audioboom.com/i/42360694/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8632894",
-   "video": {
-    "id": "hyOiNqffnpI",
-    "title": "Dulce Despedida 2024 | Live en Punto Fijo"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 283,
@@ -1459,11 +1156,8 @@
    "date": "2024-12-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/42349491/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8630694",
-   "video": {
-    "id": "anRetruWyWE",
-    "title": "Open Mic | Diciembre 23, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 282,
@@ -1473,11 +1167,8 @@
    "date": "2024-12-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/42334614/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8627744",
-   "video": {
-    "id": "jNXbgDAS04o",
-    "title": "Open Mic | Diciembre 16, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 281,
@@ -1487,11 +1178,8 @@
    "date": "2024-12-11T17:08:36.000Z",
    "image": "https://audioboom.com/i/42308054/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8622423",
-   "video": {
-    "id": "uZHI2cX2bLM",
-    "title": "Open Mic | Diciembre 2, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 280,
@@ -1501,11 +1189,8 @@
    "date": "2024-12-02T19:19:23.000Z",
    "image": "https://audioboom.com/i/42286089/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8618001",
-   "video": {
-    "id": "qPDVeKLVamM",
-    "title": "Open Mic | Noviembre 25, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 279,
@@ -1515,11 +1200,8 @@
    "date": "2024-11-25T10:00:00.000Z",
    "image": "https://audioboom.com/i/42255809/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8611862",
-   "video": {
-    "id": "d7KdiK6Ydkk",
-    "title": "Open Mic | Noviembre 18, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 278,
@@ -1529,11 +1211,8 @@
    "date": "2024-11-18T10:00:00.000Z",
    "image": "https://audioboom.com/i/42237130/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8608225",
-   "video": {
-    "id": "_HfU618q3EA",
-    "title": "Open Mic | Noviembre 11, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 277,
@@ -1543,11 +1222,8 @@
    "date": "2024-11-11T10:00:00.000Z",
    "image": "https://audioboom.com/i/42226987/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8606102",
-   "video": {
-    "id": "wqqiptL1XW4",
-    "title": "Live en Chocobar | Noviembre 1, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 276,
@@ -1557,11 +1233,8 @@
    "date": "2024-11-04T17:37:34.000Z",
    "image": "https://audioboom.com/i/42203924/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8601398",
-   "video": {
-    "id": "63iou_5CMqc",
-    "title": "Open Mic | Octubre 28, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 275,
@@ -1571,11 +1244,8 @@
    "date": "2024-10-28T17:00:39.000Z",
    "image": "https://audioboom.com/i/42185122/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8597747",
-   "video": {
-    "id": "QmBZDNgJy1s",
-    "title": "Open Mic | Octubre 21, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 274,
@@ -1585,11 +1255,8 @@
    "date": "2024-10-21T14:47:13.000Z",
    "image": "https://audioboom.com/i/42159237/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8592940",
-   "video": {
-    "id": "YrbwR7FpLpY",
-    "title": "Open Mic | Octubre 14, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 273,
@@ -1599,11 +1266,8 @@
    "date": "2024-10-18T15:30:00.000Z",
    "image": "https://audioboom.com/i/42153676/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8591781",
-   "video": {
-    "id": "9I32OXHho3Q",
-    "title": "La Santa Trinidad de comedia"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 272,
@@ -1613,11 +1277,8 @@
    "date": "2024-10-14T10:00:00.000Z",
    "image": "https://audioboom.com/i/42139670/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8589000",
-   "video": {
-    "id": "CI110IawMJQ",
-    "title": "Música australiana y tortillas españolas"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 271,
@@ -1627,11 +1288,8 @@
    "date": "2024-10-07T10:00:00.000Z",
    "image": "https://audioboom.com/i/42117069/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8584720",
-   "video": {
-    "id": "00QbtlR8A84",
-    "title": "Open Mic | Septiembre 30, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 270,
@@ -1641,11 +1299,8 @@
    "date": "2024-09-30T10:00:00.000Z",
    "image": "https://audioboom.com/i/42089637/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8579365",
-   "video": {
-    "id": "5zzfA32Tpvo",
-    "title": "Open Mic | Septiembre 23, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 269,
@@ -1655,11 +1310,8 @@
    "date": "2024-09-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/42066492/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8575277",
-   "video": {
-    "id": "-pqCjvi3Ef4",
-    "title": "Open Mic | Septiembre 16, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 268,
@@ -1669,11 +1321,8 @@
    "date": "2024-09-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/42039693/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8570326",
-   "video": {
-    "id": "KDNIeVXgBcA",
-    "title": "Open Mic | Septiembre 9, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 267,
@@ -1683,11 +1332,8 @@
    "date": "2024-09-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/42025435/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8567643",
-   "video": {
-    "id": "43kwewUlXHU",
-    "title": "Open Mic | Septiembre 2, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 266,
@@ -1697,11 +1343,8 @@
    "date": "2024-09-02T10:00:00.000Z",
    "image": "https://audioboom.com/i/42008801/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8564526",
-   "video": {
-    "id": "t4VqHdQzPNU",
-    "title": "Open Mic | Agosto 26, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 265,
@@ -1711,11 +1354,8 @@
    "date": "2024-08-26T10:00:00.000Z",
    "image": "https://audioboom.com/i/41992412/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8561190",
-   "video": {
-    "id": "XUhus3TpHsk",
-    "title": "Open Mic | Agosto 19, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 264,
@@ -1725,11 +1365,8 @@
    "date": "2024-08-19T10:00:00.000Z",
    "image": "https://audioboom.com/i/41950662/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8553568",
-   "video": {
-    "id": "DuLuqkuj_Cg",
-    "title": "Open Mic | Agosto 5, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 263,
@@ -1739,11 +1376,8 @@
    "date": "2024-08-12T10:00:00.000Z",
    "image": "https://audioboom.com/i/41950365/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8553502",
-   "video": {
-    "id": "WNSFVAh0Z-8",
-    "title": "Open Mic | Julio 29, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 262,
@@ -1753,11 +1387,8 @@
    "date": "2024-08-05T10:00:00.000Z",
    "image": "https://audioboom.com/i/41938237/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8551527",
-   "video": {
-    "id": "R4TFbyVUIsw",
-    "title": "Open Mic | Julio 22, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 261,
@@ -1767,11 +1398,8 @@
    "date": "2024-07-29T10:00:00.000Z",
    "image": "https://audioboom.com/i/41918762/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8547931",
-   "video": {
-    "id": "0MHtt9_lLZ4",
-    "title": "Arte y cosas de hermanastros"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 260,
@@ -1781,11 +1409,8 @@
    "date": "2024-07-22T10:00:00.000Z",
    "image": "https://audioboom.com/i/41901241/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8544649",
-   "video": {
-    "id": "ZgL-KYn2ifQ",
-    "title": "Open Mic | Julio 8, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 259,
@@ -1795,11 +1420,8 @@
    "date": "2024-07-15T10:00:00.000Z",
    "image": "https://audioboom.com/i/41856008/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8535644",
-   "video": {
-    "id": "X1N5vh4a2Bs",
-    "title": "Open Mic | Julio 1, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 258,
@@ -1809,11 +1431,8 @@
    "date": "2024-07-08T10:00:00.000Z",
    "image": "https://audioboom.com/i/41854433/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8535497",
-   "video": {
-    "id": "SsMhQnIAi4o",
-    "title": "Open Mic | Junio 24, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 257,
@@ -1823,11 +1442,8 @@
    "date": "2024-07-01T10:00:00.000Z",
    "image": "https://audioboom.com/i/41832977/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8532677",
-   "video": {
-    "id": "muhmmUnN_IU",
-    "title": "Open Mic | Junio 17, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 256,
@@ -1837,11 +1453,8 @@
    "date": "2024-06-24T11:00:00.000Z",
    "image": "https://audioboom.com/i/41811778/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8528772",
-   "video": {
-    "id": "_Cs6CqsXrJQ",
-    "title": "Open Mic | Junio 10, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 255,
@@ -1851,11 +1464,8 @@
    "date": "2024-06-24T10:00:00.000Z",
    "image": "https://audioboom.com/i/41811775/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8528771",
-   "video": {
-    "id": "8e-1RnmFYcE",
-    "title": "Open Mic | Junio 3, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 254,
@@ -1865,11 +1475,8 @@
    "date": "2024-06-10T16:07:48.000Z",
    "image": "https://audioboom.com/i/41771412/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8521164",
-   "video": {
-    "id": "B1t_06cWOMc",
-    "title": "Open Mic en el Paseo de Diego | Mayo 27, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 253,
@@ -1879,11 +1486,8 @@
    "date": "2024-05-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/41734182/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8514481",
-   "video": {
-    "id": "FVr2YC02v2A",
-    "title": "Open Mic en el Paseo de Diego | Mayo 20, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 252,
@@ -1893,11 +1497,8 @@
    "date": "2024-05-20T16:00:20.000Z",
    "image": "https://audioboom.com/i/41700151/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8508216",
-   "video": {
-    "id": "Mm7FbqSLuS4",
-    "title": "Open Mic en el Paseo de Diego | Mayo 13, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 251,
@@ -1907,11 +1508,8 @@
    "date": "2024-05-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/41677876/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8504203",
-   "video": {
-    "id": "_JdFE9H37TQ",
-    "title": "Open Mic en el Paseo de Diego | Mayo 6, 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 250,
@@ -1921,11 +1519,8 @@
    "date": "2024-04-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/41586254/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8490824",
-   "video": {
-    "id": "l7SQqLfoe3Y",
-    "title": "Live en Bohemius con Cristina Sánchez"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 249,
@@ -1935,11 +1530,8 @@
    "date": "2024-03-20T10:00:00.000Z",
    "image": "https://audioboom.com/i/41503858/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8475767",
-   "video": {
-    "id": "2lustCUy-Sg",
-    "title": "Nos obligaron a ir a la iglesia"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 248,
@@ -1949,11 +1541,8 @@
    "date": "2024-03-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/41484731/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8472286",
-   "video": {
-    "id": "nw7bUB0_jqo",
-    "title": "El Air Force tiene la mejor comida"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 247,
@@ -1963,11 +1552,8 @@
    "date": "2024-03-05T10:00:00.000Z",
    "image": "https://audioboom.com/i/41437957/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8463809",
-   "video": {
-    "id": "9U_k_VbKmUo",
-    "title": "MonoPR es el verdadero Street Fighter"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 246,
@@ -1977,11 +1563,8 @@
    "date": "2024-02-27T10:00:00.000Z",
    "image": "https://audioboom.com/i/41433012/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8462848",
-   "video": {
-    "id": "pjFmGftA6I4",
-    "title": "Muñequitos para adultos"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 245,
@@ -1991,11 +1574,8 @@
    "date": "2024-02-15T16:00:48.000Z",
    "image": "https://audioboom.com/i/41408732/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8458450",
-   "video": {
-    "id": "GXto4KadhcM",
-    "title": "Fanáticos de Raising Cane's"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 244,
@@ -2005,11 +1585,8 @@
    "date": "2024-02-07T10:00:00.000Z",
    "image": "https://audioboom.com/i/41383293/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8453885",
-   "video": {
-    "id": "lsgKbbXKjWA",
-    "title": "La Feria The Park y Epic Universe"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 243,
@@ -2019,11 +1596,8 @@
    "date": "2024-01-30T10:00:00.000Z",
    "image": "https://audioboom.com/i/41356393/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8448654",
-   "video": {
-    "id": "IDyl422wJtM",
-    "title": "Fernando Isaac es un Ghostbuster"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 242,
@@ -2033,11 +1607,8 @@
    "date": "2024-01-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/41274840/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8432646",
-   "video": {
-    "id": "TXsnhAHP4Pk",
-    "title": "Sin plan médico en el 2024"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 241,
@@ -2047,11 +1618,8 @@
    "date": "2023-10-31T10:00:00.000Z",
    "image": "https://audioboom.com/i/41057770/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8392686",
-   "video": {
-    "id": "ToOMilnV3O4",
-    "title": "Halloween con los Standoperos"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 240,
@@ -2061,11 +1629,8 @@
    "date": "2023-10-25T10:00:00.000Z",
    "image": "https://audioboom.com/i/41042526/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8389912",
-   "video": {
-    "id": "gs6O79SH2q4",
-    "title": "JC no exagera"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 239,
@@ -2075,11 +1640,8 @@
    "date": "2023-10-09T15:34:05.000Z",
    "image": "https://audioboom.com/i/40997497/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8381425",
-   "video": {
-    "id": "ggjZDtX5E-s",
-    "title": "Antonio quiere besar a todos sus compañeros"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 238,
@@ -2089,11 +1651,8 @@
    "date": "2023-10-02T10:00:00.000Z",
    "image": "https://audioboom.com/i/40973852/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8377026",
-   "video": {
-    "id": "X9_lng1nITg",
-    "title": "Lari Poppins es muy alta pa' ti"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 237,
@@ -2103,11 +1662,8 @@
    "date": "2023-09-15T21:11:09.000Z",
    "image": "https://audioboom.com/i/40929272/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8368716",
-   "video": {
-    "id": "dszeKU7IXBo",
-    "title": "La historia de ESOEZ según Victor Villamil"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 236,
@@ -2117,11 +1673,8 @@
    "date": "2023-09-07T17:39:50.000Z",
    "image": "https://audioboom.com/i/40902936/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8363834",
-   "video": {
-    "id": "0rkDYt5UArM",
-    "title": "De Cayey a Florida con Erick Bonilla"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 235,
@@ -2131,11 +1684,8 @@
    "date": "2023-08-01T23:01:06.000Z",
    "image": "https://audioboom.com/i/40791389/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8343740",
-   "video": {
-    "id": "pNM6KJCrhFE",
-    "title": "¿Hay parque mejor que Islands of Adventure?"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 234,
@@ -2145,11 +1695,8 @@
    "date": "2023-07-14T18:31:36.000Z",
    "image": "https://audioboom.com/i/40743241/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8335102",
-   "video": {
-    "id": "pCXEhi2jdCs",
-    "title": "Standoperos Chisteando en Florida"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 233,
@@ -2159,11 +1706,8 @@
    "date": "2023-07-03T15:51:56.000Z",
    "image": "https://audioboom.com/i/40700668/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8327242",
-   "video": {
-    "id": "d5MNRmClAzg",
-    "title": "¿Quién es Ale Krim?"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 232,
@@ -2173,11 +1717,8 @@
    "date": "2023-06-15T10:00:00.000Z",
    "image": "https://audioboom.com/i/40644328/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8317566",
-   "video": {
-    "id": "8MtF2BuRGuo",
-    "title": "Lo más importante en la vida"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 231,
@@ -2187,11 +1728,8 @@
    "date": "2023-06-08T10:00:00.000Z",
    "image": "https://audioboom.com/i/40613187/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8312139",
-   "video": {
-    "id": "eue1qGs0Cw0",
-    "title": "¿Ponce realmente es Ponce?"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 230,
@@ -2201,11 +1739,8 @@
    "date": "2023-05-26T17:35:46.000Z",
    "image": "https://audioboom.com/i/40589298/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8307825",
-   "video": {
-    "id": "qY0cTg01bHM",
-    "title": "Explorando Hyrule y gritando en Backlash"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 229,
@@ -2215,11 +1750,8 @@
    "date": "2023-05-04T14:34:56.000Z",
    "image": "https://audioboom.com/i/40520247/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8295339",
-   "video": {
-    "id": "ULAs_fwltFM",
-    "title": "Comparando películas de videojuegos"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 228,
@@ -2229,11 +1761,8 @@
    "date": "2023-04-23T18:32:37.000Z",
    "image": "https://audioboom.com/i/40471910/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8286252",
-   "video": {
-    "id": "VoahoQezG4s",
-    "title": "Alfredo De Quesada es un rey de la salsa"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 227,
@@ -2243,11 +1772,8 @@
    "date": "2023-03-13T10:00:00.000Z",
    "image": "https://audioboom.com/i/40341869/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8262475",
-   "video": {
-    "id": "_uRW8MxFbUw",
-    "title": "Modificando material con Josedwardo, Lonnie Contreras y Jay Narvarte"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 226,
@@ -2257,11 +1783,8 @@
    "date": "2023-02-09T10:00:00.000Z",
    "image": "https://audioboom.com/i/40238621/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8244020",
-   "video": {
-    "id": "Hfn1fPz5F6Q",
-    "title": "Comedia y arte artificial con Esteban Ruíz"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 225,
@@ -2271,11 +1794,8 @@
    "date": "2023-02-02T15:29:08.000Z",
    "image": "https://audioboom.com/i/40219612/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8240736",
-   "video": {
-    "id": "CryCM0_vXkM",
-    "title": "Viviendo de la comedia con Cristina Sánchez"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 224,
@@ -2285,11 +1805,8 @@
    "date": "2023-01-26T10:00:00.000Z",
    "image": "https://audioboom.com/i/40185025/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8234990",
-   "video": {
-    "id": "VjLbFAWdF_U",
-    "title": "Fernando le gusta compartir sus músicos"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 223,
@@ -2299,11 +1816,8 @@
    "date": "2023-01-20T00:40:17.000Z",
    "image": "https://audioboom.com/i/40174026/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8233119",
-   "video": {
-    "id": "TO8W-p8GTHI",
-    "title": "El DJ de los EMOs de Puerto Rico"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 222,
@@ -2313,11 +1827,8 @@
    "date": "2023-01-12T19:32:19.000Z",
    "image": "https://audioboom.com/i/40150571/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8228780",
-   "video": {
-    "id": "Nh_xA0j03l4",
-    "title": "Pastol Sánchez dice que la Biblia está algarete"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 221,
@@ -2327,11 +1838,8 @@
    "date": "2023-01-05T17:03:18.000Z",
    "image": "https://audioboom.com/i/40128421/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8224978",
-   "video": {
-    "id": "juGga22Yr0Q",
-    "title": "Tiraera entre Santa y Los Reyes Magos"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 220,
@@ -2341,11 +1849,8 @@
    "date": "2022-12-02T20:33:28.000Z",
    "image": "https://audioboom.com/i/40026773/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8206771",
-   "video": {
-    "id": "59qfcrCDayU",
-    "title": "Poniendo a mis panas frente a cámara"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 219,
@@ -2355,11 +1860,8 @@
    "date": "2022-11-25T19:13:58.000Z",
    "image": "https://audioboom.com/i/40003802/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8202650",
-   "video": {
-    "id": "J13gIqps_As",
-    "title": "Entre pérdidas y \"algo extra\"... | Dulce Compañía"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 218,
@@ -2369,11 +1871,8 @@
    "date": "2022-08-30T10:00:00.000Z",
    "image": "https://audioboom.com/i/39574022/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8147912",
-   "video": {
-    "id": "IfJ4B94lQTw",
-    "title": "Regresando a Westeros con House of the Dragon"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 217,
@@ -2383,11 +1882,8 @@
    "date": "2022-08-23T10:00:00.000Z",
    "image": "https://audioboom.com/i/39552211/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8144119",
-   "video": {
-    "id": "1s9bj3TTYUs",
-    "title": "Erick aclara lo que pasó en el Roast Battle | Dulce Compañía"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 216,
@@ -2397,11 +1893,8 @@
    "date": "2022-08-16T10:00:00.000Z",
    "image": "https://audioboom.com/i/39529838/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8139924",
-   "video": {
-    "id": "eVFfCBAzkyM",
-    "title": "Una paloma le robó el show a Pablo Rosario | Dulce Compañía"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 215,
@@ -2411,11 +1904,8 @@
    "date": "2022-08-10T19:15:14.000Z",
    "image": "https://audioboom.com/i/39514043/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/8136694",
-   "video": {
-    "id": "p8pruxW53U0",
-    "title": "El podcast que se rehúsa a morir | Dulce Compañía"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 214,
@@ -3789,11 +3279,8 @@
    "date": "2018-02-16T12:00:00.000Z",
    "image": "https://audioboom.com/i/31811734/s=1400x1400/el=1/rt=fill.png",
    "link": "https://audioboom.com/posts/6677309",
-   "video": {
-    "id": "KGxJ61rBZQE",
-    "title": "Esto hubiese partido en los 90’s"
-   },
-   "channel": "dulce"
+   "video": null,
+   "channel": null
   },
   {
    "num": 89,
